@@ -9,6 +9,8 @@ import { CategoryModule } from './modules/category/category.module';
 import { ProductsModule } from './modules/products/products.module';
 import { OrdersModule } from './modules/orders/orders.module';
 import { ThrottlerModule } from '@nestjs/throttler';
+import { PaymentsModule } from './modules/payments/payments.module';
+import { CartsModule } from './modules/carts/carts.module';
 
 @Module({
   imports: [
@@ -25,6 +27,8 @@ import { ThrottlerModule } from '@nestjs/throttler';
     CategoryModule,
     ProductsModule,
     OrdersModule,
+    PaymentsModule,
+    CartsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
